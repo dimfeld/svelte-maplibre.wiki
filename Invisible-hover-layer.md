@@ -1,4 +1,4 @@
-This is a nice pattern when you want a map with hover behavior on thin map lines. Draw the lines in one layer, then place another layer over it with the same data, but thicker lines and zero opacity.
+This is a nice pattern when you want a map with hover behavior on thin map lines. Draw the lines in one layer, then place another layer over it with the same data, but thicker lines and zero opacity. This makes it much easier to place the mouse cursor over the desired line.
 
 ```svelte
   <MapLibre {bounds} style="https://basemaps.cartocdn.com/gl/positron-gl-style/style.json">
